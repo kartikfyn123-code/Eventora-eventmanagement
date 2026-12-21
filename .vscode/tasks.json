@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Check email helper syntax",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"--check",
+				"server/utils/email.js"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
